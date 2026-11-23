@@ -33,8 +33,10 @@
 	desc = "Contains various utilities for selling wares and the like."
 
 /obj/structure/closet/crate/blacksmith_seller/PopulateContents()
-	var/obj/item/stack/cable_coil/new_cable_one = new(src, MAXCOIL)
-
+	var/obj/item/stack/cable_coil/new_cable = new(src, MAXCOIL)
+	new /obj/item/storage/toolbox/electrical(src)
+	new /obj/item/circuitboard/machine/vendor(src)
+	new /obj/item/vending_refill/custom(src)
 
 /obj/item/survivalcapsule/debug_smithing_pod
 	name = "deployable debug smithing capsule"
