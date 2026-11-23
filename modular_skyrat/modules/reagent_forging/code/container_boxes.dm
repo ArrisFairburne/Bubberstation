@@ -28,6 +28,14 @@
 	new /obj/item/stack/sheet/leather/five(src)
 	new /obj/item/stack/sheet/cloth/five(src)
 
+/obj/structure/closet/crate/blacksmith_seller
+	name = "blacksmith's vending crate"
+	desc = "Contains various utilities for selling wares and the like."
+
+/obj/structure/closet/crate/blacksmith_seller/PopulateContents()
+	var/obj/item/stack/cable_coil/new_cable_one = new(src, MAXCOIL)
+
+
 /obj/item/survivalcapsule/debug_smithing_pod
 	name = "deployable debug smithing capsule"
 	desc = "You probably shouldn't see this."
