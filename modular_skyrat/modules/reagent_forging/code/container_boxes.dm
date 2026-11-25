@@ -37,6 +37,17 @@
 	new /obj/item/storage/toolbox/electrical(src)
 	new /obj/item/circuitboard/machine/vendor(src)
 	new /obj/item/vending_refill/custom(src)
+	new /obj/item/storage/box/diy_signboard(src)
+
+/obj/item/storage/box/diy_signboard
+	name = "DIY signboard kit"
+	desc = "Contains everything needed to craft a signboard by hand. Comes with a pen to label it, after it's built."
+
+/obj/item/storage/box/diy_signboard/PopulateContents()
+	var/obj/item/stack/sheet/tempstack = new /obj/item/stack/sheet/mineral/wood(src)
+	tempstack.add(4)
+	new /obj/item/screwdriver(src)
+	new /obj/item/pen(src)
 
 /obj/item/survivalcapsule/debug_smithing_pod
 	name = "deployable debug smithing capsule"
