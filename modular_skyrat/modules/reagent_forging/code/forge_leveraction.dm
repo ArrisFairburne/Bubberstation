@@ -76,22 +76,27 @@
 	return
 
 
-
+/*
 /obj/item/gun/ballistic/shotgun/leveraction/update_icon(updates)
 	. = ..()
 	if(sawn_off)
 		icon_state = "leveraction_wood_sawnoff"
 	else
 		icon_state = "leveraction_wood"
+		*/
 
-/obj/item/gun/ballistic/shotgun/leveraction/update_underlays()
+/obj/item/gun/ballistic/shotgun/leveraction/update_overlays()
 	. = ..()
 
-	var/mutable_appearance/temp_mutable
+	var/mutable_appearance/metal_appearance
+	var/mutable_appearance/wood_appearance
 	if(sawn_off)
-		temp_mutable = mutable_appearance(icon, "leveraction_metal_sawnoff")
+		metal_appearance = mutable_appearance(icon, "leveraction_metal_sawnoff")
+		wood_appearance = mutable_appearance(icon, "leveraction_wood_sawnoff")
 	else
-		temp_mutable = mutable_appearance(icon, "leveraction_metal")
+		metal_appearance = mutable_appearance(icon, "leveraction_metal")
+		wood_appearance = mutable_appearance(icon, "leveraction_wood")
 
-	temp_mutable.color = color
-	. += temp_mutable
+	metal_appearance.color = main_material.color
+	. += metal_appearance
+	. += wood_appearance
