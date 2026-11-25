@@ -44,6 +44,7 @@
 	if(!isnull(user))
 		var/obj/item/bodypart/other_hand = user.has_hand_for_held_index(user.get_inactive_hand_index())
 		if(user.get_inactive_held_item() || !other_hand)
+			playsound(src, 'sound/effects/magic/clockwork/fellowship_armory.ogg', 35, TRUE, frequency = 90000 - (active * 30000))
 			SpinAnimation(onehanded_rack_delay, 1, clockwise = FALSE)
 			apply_onehanded_rack_delay()
 
