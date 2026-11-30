@@ -192,6 +192,14 @@
 	spawn_item = /obj/item/forging/complete/revolver_frame
 	desc = "The frame of a classical single-action revolver."
 
+/obj/item/forging/incomplete/revolver_frame
+	name = "incomplete lever-action shell"
+	icon_state = "hot_leveraction_metal"
+	completion_quality_points = 175
+	max_perfect_hits = 200
+	spawn_item = /obj/item/forging/complete/revolver_frame
+	desc = "The parts of a classical single-action revolver."
+
 /obj/item/forging/incomplete/baseball_bat
 	name = "incomplete baseball bat"
 	icon_state = "hot_baseball_bat"
@@ -364,6 +372,10 @@
 /obj/item/forging/complete/revolver_frame
 	name = "single-action revolver frame"
 	icon_state = "revolver_frame"
+
+/obj/item/forging/complete/revolver_frame
+	name = "lever-action shotgun parts"
+	icon_state = "leveraction_metal"
 
 /obj/item/forging/complete/rail_nail
 	name = "rail nail"

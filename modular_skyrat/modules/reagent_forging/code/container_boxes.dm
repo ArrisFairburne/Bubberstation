@@ -38,6 +38,7 @@
 	new /obj/item/circuitboard/machine/vendor(src)
 	new /obj/item/vending_refill/custom(src)
 	new /obj/item/storage/box/diy_signboard(src)
+	new /obj/item/toy/crayon/spraycan(src)
 
 /obj/item/storage/box/diy_signboard
 	name = "DIY signboard kit"
